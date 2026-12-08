@@ -11,8 +11,9 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v3
       - name: Build
-        run: chmod +x gradlew && ./gradlew build
+        run: gradle build
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
