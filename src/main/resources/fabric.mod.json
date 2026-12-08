@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "kaizenhack",
+  "version": "1.0.0",
+  "name": "KaizenHack",
+  "description": "AutoClicker antiban + Hitbox Expand",
+  "authors": ["anon"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.kaizenhack.KaizenHackMod"]
+  },
+  "mixins": ["kaizenhack.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
